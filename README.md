@@ -1,6 +1,6 @@
 # 📸 PhotoFinder
 
-**AI-powered face search across Google Drive photos.** Upload a face image, and PhotoFinder finds all matching photos from a connected Google Drive folder — using face detection, vector embeddings, and similarity search.
+**AI-powered face search across Google Drive photos.** Upload a face image, and PhotoFinder finds all matching photos from a public Google Drive link — using face detection, vector embeddings, and similarity search.
 
 ## Architecture
 
