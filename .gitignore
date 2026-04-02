@@ -1,0 +1,67 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+venv/
+.venv/
+env/
+.env
+
+# ========================
+# Node.js / React
+# ========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# ========================
+# Runtime / Generated Data
+# ========================
+**/data/cache/
+**/data/unique_faces/
+**/data/debug_exif.csv
+**/debug_data/
+temp_query.jpg
+face_output.txt
+
+# ========================
+# IDE & OS
+# ========================
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# Services NOT pushed to GitHub
+# ========================
+frontend_streamlit/
+face_search_drive/
+
+# ========================
+# Secrets
+# ========================
+.env
+.env.local
+.env.*.local

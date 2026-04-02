@@ -1,0 +1,17 @@
+###
+# curl -X POST http://localhost:5000/index -H "Content-Type: application/json" -d '{"drive_url": "https://drive.google.com/drive/folders/1ANrC9kPrcFeWfalXutFb3mqWIkXHDF8F?usp=sharing"}'
+POST http://127.0.0.1:5000/index
+Content-Type: application/json
+
+{"drive_url": "https://drive.google.com/drive/folders/1ANrC9kPrcFeWfalXutFb3mqWIkXHDF8F?usp=sharing"}
+
+###
+# curl -X POST --location "http://127.0.0.1:5000/index"
+#    -H "Content-Type: application/json"
+#    -d '{"drive_url": "https://drive.google.com/drive/folders/1ANrC9kPrcFeWfalXutFb3mqWIkXHDF8F?usp=sharing"}'
+POST http://127.0.0.1:5000/index
+Content-Type: application/json
+
+{"drive_url": "https://drive.google.com/drive/folders/1ANrC9kPrcFeWfalXutFb3mqWIkXHDF8F?usp=sharing"}
+
+###
